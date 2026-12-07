@@ -1,0 +1,83 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap");
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css");
+@import url("https://fonts.gstatic.com");
+@import url("");
+
+body {
+font-family: roboto;
+margin-left: 250px;
+}
+
+form {
+    font-size: 1.6rem;
+    margin: 30px 20px 30px;
+    padding: 10px 10px 10px 10px;
+    justify-content: center;
+    display: inline-block;
+    border: solid, #86056a;
+    border-radius: 2rem;
+    width: 1420px;
+}
+
+img {
+    width: 10vw;
+    height: 20vw;
+    border-radius: 1rem;
+    padding: 10px;
+    display: inline-block;
+}
+
+.header {
+    border: solid, #fda3e8;
+    width: 1340px;
+    color: #333;
+    border-radius: 1rem;
+    padding: 30px;
+    display: inline-block;
+}
+
+.cv {
+    font-size: 18px;
+    font-family: Georgia;
+    font-weight: bold;
+    color: #999899;
+}
+h1 {
+    font-family: Georgia;
+}
+h2 {
+    font-family: Georgia;
+}
+li {
+    text-align: left;
+    margin-left: 380px;
+}
+p {
+   font-size: 30px;
+}
+
+.left {
+    float: left;
+    margin-right: 1rem;
+    margin-bottom: 1rem;
+}
+.container {
+    display: inline-block;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(229, 137, 252);
+    font-family: cooper black;
+}
+
+h2 {
+    color: rgb(187, 180, 185);
+    
+}
+
+strong {
+    color: rgb(107, 106, 107);
+}
+
+
